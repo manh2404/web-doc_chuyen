@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f4ff;
+  --color-foreground: #261e39;
+  --color-muted: #5d506f;
+  --color-surface: #ffffff;
+  --color-line: #d9cfe9;
+  --color-accent: #482c78;
+  --color-on-accent: #ffffff;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+}
