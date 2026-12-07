@@ -1,18 +1,66 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/noto-serif/noto-serif-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/noto-serif/noto-serif-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/noto-serif/noto-serif-vietnamese-wght-normal.woff2") format("woff2");
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
 @theme {
-  --color-background: #f7f4ff;
-  --color-foreground: #261e39;
-  --color-muted: #5d506f;
-  --color-surface: #ffffff;
-  --color-line: #d9cfe9;
-  --color-accent: #482c78;
-  --color-on-accent: #ffffff;
+  --color-background: var(--hien-bg);
+  --color-foreground: var(--hien-text);
+  --color-muted: var(--hien-muted);
+  --color-surface: var(--hien-surface);
+  --color-line: var(--hien-border);
+  --color-accent: var(--hien-accent);
+  --color-on-accent: var(--hien-on-accent);
+  --color-teal-ink: var(--hien-header);
+  --color-seafoam: var(--hien-muted-surface);
 }
 
 @layer base {
-  :focus-visible {
-    outline: 2px solid var(--color-accent);
-    outline-offset: 4px;
-  }
+  body { font-family: "Segoe UI", system-ui, sans-serif; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@layer components {
+  .story-wrap { @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6; }
+  .story-title { @apply font-semibold tracking-tight; }
+  .story-button { @apply inline-flex min-h-11 items-center justify-center rounded-md bg-accent px-5 py-2.5 text-center font-semibold text-on-accent disabled:opacity-50; }
+  .story-button:hover:not(:disabled) { background: var(--hien-accent-hover); }
+  .story-outline { @apply inline-flex min-h-11 items-center justify-center rounded-md border border-line bg-surface px-4 py-2.5 text-center font-semibold text-foreground hover:border-accent disabled:opacity-50; }
+  .story-panel { @apply rounded-xl border border-line bg-surface p-5 sm:p-6; }
+  .story-input { @apply w-full min-w-0 rounded-md border border-line bg-surface px-3 py-2.5 text-foreground; }
+  .story-link { @apply font-semibold text-accent underline underline-offset-4; }
+  .story-error { @apply rounded-lg border border-line bg-surface px-4 py-3 text-sm; color: var(--hien-danger); }
+  .story-notice { @apply rounded-lg border border-line bg-seafoam px-4 py-3 text-sm text-foreground; }
+  .reader-page { --reader-bg: #fffefa; --reader-ink: #252e2f; --reader-line: #d7ddd5; background: var(--reader-bg); color: var(--reader-ink); border-color: var(--reader-line); }
+  .reader-page[data-theme="dark"] { --reader-bg: #202a2b; --reader-ink: #eef0e7; --reader-line: #536467; }
+  .reader-page[data-theme="paper"] { --reader-bg: #f5e8ce; --reader-ink: #372e24; --reader-line: #d5c2a2; }
+  .reader-page a { color: inherit; text-decoration: underline; text-underline-offset: .22em; }
+  .reader-page .story-title { font-family: "Noto Serif", Georgia, serif; }
+  .reader-copy { font-family: "Noto Serif", Georgia, serif; overflow-wrap: anywhere; }
+  .reader-copy p + p { margin-top: 1.3em; }
 }

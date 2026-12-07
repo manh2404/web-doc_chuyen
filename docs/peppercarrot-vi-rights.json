@@ -1,0 +1,22 @@
+{
+  "source": {
+    "key": "peppercarrot",
+    "name": "Hạt Tiêu & Cà Rốt - Pepper&Carrot",
+    "adapter": "peppercarrot",
+    "enabled": true,
+    "syncEnabled": true
+  },
+  "rights": {
+    "key": "peppercarrot-vi-01-03",
+    "sourceKey": "peppercarrot",
+    "workId": "peppercarrot-vi",
+    "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "https://www.peppercarrot.com/en/documentation/120_License_best_practices.html ; https://www.peppercarrot.com/vi/webcomic-sources/ep01_Potion-of-Flight.html ; https://www.peppercarrot.com/vi/webcomic-sources/ep02_Rainbow-potions.html ; https://www.peppercarrot.com/vi/webcomic-sources/ep03_The-secret-ingredients.html",
+    "rightsHolder": "David Revoy và các tác giả được ghi công",
+    "attribution": "Hạt Tiêu & Cà Rốt của David Revoy (tranh, kịch bản); bản dịch tiếng Việt của Binh Pham. CC BY 4.0. Trang ảnh giữ nguyên nội dung của bản kết xuất chính thức.",
+    "sourceUrl": "https://www.peppercarrot.com/vi/webcomics/index.html",
+    "allowedActions": ["metadata", "cover", "pages", "translation", "redisplay"],
+    "chapterIds": ["ep01_Potion-of-Flight", "ep02_Rainbow-potions", "ep03_The-secret-ingredients"]
+  }
+}

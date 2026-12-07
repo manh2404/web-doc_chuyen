@@ -33,6 +33,10 @@ yarn-error.log*
 # Local environment settings
 .env*
 !.env.example
+/.dev-mail/
+/test-results/
+/import-data/
+/playwright-report/
 
 # vercel
 .vercel

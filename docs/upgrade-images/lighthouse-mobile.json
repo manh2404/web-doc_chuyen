@@ -1,0 +1,22 @@
+{
+    "lighthouse":  "13.6.0",
+    "formFactor":  "mobile",
+    "throttlingMethod":  "simulate",
+    "roundTripTimeMs":  150,
+    "throughputKbps":  1638.4,
+    "cpuSlowdown":  4,
+    "url":  "http://localhost:3001/",
+    "performance":  90,
+    "accessibility":  100,
+    "seo":  69,
+    "lcpMs":  3561,
+    "cls":  0,
+    "tbtMs":  69,
+    "failedAccessibilityAndSeoAudits":  [
+                                            {
+                                                "id":  "is-crawlable",
+                                                "title":  "Page is blocked from indexing",
+                                                "score":  0
+                                            }
+                                        ]
+}

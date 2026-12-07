@@ -1,0 +1,22 @@
+{
+  "source": {
+    "key": "mini-fantasy-original",
+    "name": "Mini Fantasy Theater · David Revoy",
+    "adapter": "local",
+    "enabled": true,
+    "syncEnabled": false
+  },
+  "rights": {
+    "key": "mini-fantasy-en-001-003-010",
+    "sourceKey": "mini-fantasy-original",
+    "workId": "mini-fantasy-theater-en",
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater.html",
+    "evidence": "https://www.peppercarrot.com/en/miniFantasyTheater/001.html ; https://www.peppercarrot.com/en/miniFantasyTheater/003.html ; https://www.peppercarrot.com/en/miniFantasyTheater/010.html",
+    "rightsHolder": "David Revoy",
+    "attribution": "Mini Fantasy Theater, tranh và kịch bản của David Revoy. CC BY-SA 4.0. Bản tiếng Anh gốc. Các trang ảnh được giữ nguyên; bản thu nhỏ của ảnh tập 1 được dùng làm bìa và áp dụng cùng giấy phép.",
+    "allowedActions": ["metadata", "cover", "pages", "redisplay"],
+    "chapterIds": ["001", "003", "010"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "browser": "Microsoft Edge",
+  "networkThrottling": false,
+  "cpuThrottling": false,
+  "samples": [
+    {
+      "width": 1440,
+      "height": 900,
+      "lcpMs": 460,
+      "cls": 0.0048,
+      "ttfbMs": 66
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "lcpMs": 176,
+      "cls": 0.0847,
+      "ttfbMs": 77
+    }
+  ]
+}

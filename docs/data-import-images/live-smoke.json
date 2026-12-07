@@ -1,0 +1,24 @@
+{
+  "stories": [
+    {
+      "slug": "hat-tieu-va-ca-rot",
+      "title": "Hạt Tiêu & Cà Rốt",
+      "chapters": 3,
+      "pages": 21,
+      "imageBytes": 9209659,
+      "firstChapter": 1
+    },
+    {
+      "slug": "mini-fantasy-theater",
+      "title": "Mini Fantasy Theater",
+      "chapters": 3,
+      "pages": 3,
+      "imageBytes": 14137761,
+      "firstChapter": 1
+    }
+  ],
+  "inspectedPageResponses": 24,
+  "publishedStoryCount": 5,
+  "width": 360,
+  "consoleErrors": []
+}
